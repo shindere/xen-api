@@ -57,7 +57,7 @@ runs:
       with:
         ocaml-compiler: ${{ inputs.ocaml_version }}
         opam-repositories: |
-          xs-opam: ${{ steps.dotenv.outputs.repository }}
+          xs-opam: https://github.com/shindere/xs-opam.git#fetch-xapi-packages
         cache: true
         opam-pin: false
         cache-prefix: v3-${{ steps.system-info.outputs.name }}-${{ steps.system-info.outputs.release }}
